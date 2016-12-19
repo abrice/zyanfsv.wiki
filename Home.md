@@ -1,8 +1,9 @@
 Welcome to the zyanfsv wiki!
 
-These are the standard zfsv translatorCodes:
+These are the standard zfsv translatorCodes with their English titles:
 
 * revenue.total: Revenue
+
 * cost.revenue: Cost of Revenue
 * cost.research: R&D
 * cost.general: General & Admin
@@ -13,7 +14,7 @@ These are the standard zfsv translatorCodes:
 * cost.tax: Tax
 * cost.minorityInterest: Minority
 * cost.discontinuedOperations: Discontinued Operations
-* : 
+ 
 * profit.gross: Gross Profit
 * profit.operating: Operating Profit
 * profit.ebit: EBIT
@@ -21,7 +22,7 @@ These are the standard zfsv translatorCodes:
 * profit.continuingOperations: Profit from Operations
 * profit.commonShares: Profit for Common Shares
 * profit.netIncome: Net Income
-* : 
+ 
 * assets.current.cash: Cash
 * assets.current.other: Other
 * assets.current.receivables: Receivables
@@ -32,20 +33,20 @@ These are the standard zfsv translatorCodes:
 * assets.noncurrent.other: Other
 * assets.total: Total Assets
 * assets.net: Net Assets
-* : 
+
 * liabilities.current.payables: Payables
 * liabilities.current.other: Other
 * liabilities.current.total: Current Liabilities
 * liabilities.noncurrent.debt: Debt
 * liabilities.noncurrent.other: Other
 * liabilities.total: Total Liabilities
-* : 
+ 
 * equity.stock.other: Other Stock
 * equity.stock.common: Common Stock
 * equity.retainedEarnings: Retained Earnings
 * equity.other: Other Equity
 * equity.total: Total Equity
-* : 
+
 * cashflow.depreciation: Depreciation
 * cashflow.adjustments: Adjustments
 * cashflow.change.receivables: Change in Receivables
