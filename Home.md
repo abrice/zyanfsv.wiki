@@ -45,7 +45,6 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |liabilities.total|Total Liabilities||
 ||||
-|equity.stock.other|Other Stock||
 |equity.stock.common|Common Stock||
 |equity.retainedEarnings|Retained Earnings||
 |equity.other|Other Equity||
@@ -76,4 +75,5 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.financing.total|Total Financing Cashflow||
 ||||
 |cashflow.totalChange|Total Cash Change||
+||||
 |cashflow.change.fx|Change in FX||
