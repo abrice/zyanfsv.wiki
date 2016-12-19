@@ -5,7 +5,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
-|revenue.total |**Revenue**|Value for all the revenue. Used in [gross.profit] calculation|
+|revenue.total |Revenue|Value for all the revenue. Used in [gross.profit] calculation|
 |cost.revenue|Cost of Revenue|Value for all the direct costs of revenue. Used in [gross.profit] calculation|
 |profit.gross|Gross Profit|[revenue-total]-[cost.revenue]|
 ||||
@@ -76,4 +76,4 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |cashflow.totalChange|Total Cash Change||
 ||||
-|cashflow.change.fx|Change in FX||
+|cashflow.change.fx|Change in FX|Total effect of foreign exchange changes|
