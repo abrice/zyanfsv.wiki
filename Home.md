@@ -2,7 +2,9 @@ Welcome to the zyanfsv wiki!
 
 These are the standard zfsv translatorCodes with their English titles:
 
-### revenue.total: **Revenue**
+
+|revenue.total |**Revenue**|
+|---------------|------------------------|
 Value for all the revenue.
 
 [revenue.total] - [cost.revenue] = [gross.profit]
