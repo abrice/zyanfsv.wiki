@@ -28,6 +28,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |assets.noncurrent.investments|Investments||
 |assets.noncurrent.property|Property and Equipment|Property, plant, and equipment|
+|assets.noncurrent.goodwill|Goodwill||
 |assets.noncurrent.other|Other||
 |assets.noncurrent.total|Non-Current Assets|Sum of all non-current assets (Investments, property, other)|
 ||||
@@ -55,23 +56,24 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |cashflow.change.receivables|Change in Receivables||
 |cashflow.change.inventory|Change in Inventories||
-|cashflow.change.currentAssets|Change in other current assets|excluding cash, receivables, and inventory|
+|cashflow.change.currentAssets|Change in other cashflows from current assets|excluding cash, receivables, and inventory|
 ||||
-|cashflow.change.shorttermDebt|Change in short-term debt||
-|cashflow.change.currentLiabilities|Change in other current liabilities|excluding short-term debt|
+|cashflow.change.currentLiabilities|Change in other cashflows from current liabilities|excluding short-term debt|
+|cashflow.operatingOther|Change in Other|Changes in any other cashflows from operating activities|
 ||||
 |cashflow.operating.total|Total Operating Cashflow|Depreciation, adjustments,change in receivables, inventory, other current assets, change in other current liabilities|
 ||||
-|cashflow.change.stock|Change in Stock||
-|cashflow.operatingOther|Other Operating||
-
 |cashflow.capex|Capital Expenditures||
-|cashflow.investments|Investments||
-|cashflow.investingOther|Other Investing||
+|cashflow.change.investments|Change in Investments||
+|cashflow.investingOther|Change in Other|Changes in any other cashflows from investing activities|
+||||
 |cashflow.investing.total|Total Investing Cashflow||
+||||
 |cashflow.dividends|Dividends||
-|cashflow.netDebt|Net Debt||
-|cashflow.financingOther|Other Financing||
+|cashflow.change.currentDebt|Change in Current Debt||
+|cashflow.change.noncurrentDebt|Change in non-current Debt|Change in debt not covered by [cashflow.change.currentDebt]|
+|cashflow.financingOther|Change in Other|Changes in any other cashflows from financing activities|
 |cashflow.financing.total|Total Financing Cashflow||
+||||
 |cashflow.totalChange|Total Cash Change||
 |cashflow.change.fx|Change in FX||
