@@ -4,6 +4,7 @@ These are the standard zfsv translatorCodes with their English titles:
 
 ### revenue.total: **Revenue**
 Value for all the revenue.
+
 [revenue.total] - [cost.revenue] = [gross.profit]
 
 ### cost.revenue: Cost of Revenue
