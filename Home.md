@@ -3,10 +3,19 @@ Welcome to the zyanfsv wiki!
 These are the standard zfsv translatorCodes with their English titles:
 
 ### revenue.total: **Revenue**
+Value for all the revenue.
+[revenue.total] - [cost.revenue] = [gross.profit]
 
 ### cost.revenue: Cost of Revenue
+Value for all the direct costs of revenue. 
+[revenue.total] - [cost.revenue] = [gross.profit]
+
 ### cost.research: R&D
+Value for Research and Development costs.
+
 ### cost.general: General & Admin
+Value for General and Administration costs.
+
 ### cost.nonrecurring: Non-Recurring
 ### cost.other: Other Operating
 ### cost.operating.total: Expenses
