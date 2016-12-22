@@ -6,7 +6,7 @@ A [schema] is a JSON object that has an array of nodes that describe what will b
 Other key/values can be included in the JSON object but are ignored. For example: 
 
         {description: "A useful description of the schema",
-         nodes: []}`
+         nodes: []}
 
 
 # Nodes
@@ -45,14 +45,14 @@ The constituent parts of a node. Each layer is a [type]. Layers are drawn in the
 
 ### Type: rect
 Draws a rectangle
-* width: the width, in pixels, of the containing rectangle
-* height: the height, in pixels, of the containing rectangle
-* yadd: an offset, in pixels, to the parent y-position
+* width: the width, in pixels, of the rectangle
+* height: the height, in pixels, of the rectangle
 * xadd: an offset, in pixels, to the parent x-position
+* yadd: an offset, in pixels, to the parent y-position
 * spec: an object containing:
-   * fill: a colour value (#xxxxxx or "red") for the bar's fill
-   * stroke: a colour value (#xxxxxx or "red") for the rectangle's border
-   * strokewidth: a value, in pixels, for the width of the border around the rectangle
+   * fill: a colour value (#xxxxxx or "red") for the fill
+   * stroke: a colour value (#xxxxxx or "red") for the border
+   * strokewidth: a value, in pixels, for the width of the border
    * rx: a value, in pixels, for the horizontal rounding of all the bar's corners. rx and ry are normally equal.
    * ry: a value, in pixels, for the vertical rounding of all the bar's corners. rx and ry are normally equal.
 
@@ -60,8 +60,8 @@ Draws a rectangle
 Draws the columns for a bar chart using the parent's values
 * width: the width, in pixels, of the containing rectangle
 * height: the height, in pixels, of the containing rectangle
-* yadd: an offset, in pixels, to the parent y-position
 * xadd: an offset, in pixels, to the parent x-position
+* yadd: an offset, in pixels, to the parent y-position
 * title: an object containing:
    * shortext: needed?
    * dataformat:
@@ -71,5 +71,22 @@ Draws the columns for a bar chart using the parent's values
 * scalefields: used if [scale] is set to "fields"
    * an array of translatorCodes that will be summed to establish the upper and lower scale bounds
 * spec: an object containing:
-   * fill: a colour value (#xxxxxx or "red") foe the bar's fill
+   * fill: a colour value (#xxxxxx or "red") forthe bar's fill
+
+
+### Type: circle
+Draws a circle
+* r: the radius, in pixels, of the circle
+* xadd: an offset, in pixels, to the parent x-position
+* yadd: an offset, in pixels, to the parent y-position
+* spec: an object containing:
+   * fill: a colour value (#xxxxxx or "red") for the fill
+   * stroke: a colour value (#xxxxxx or "red") for the border
+   * strokewidth: a value, in pixels, for the width of the border
+
+For example:
+
+           {"type":"circle","r":22,"xadd":-1,"yadd":20,
+            "spec": {"fill": "#ff5522","stroke":"#cccccc","strokewidth":"0"}
+           }
 
