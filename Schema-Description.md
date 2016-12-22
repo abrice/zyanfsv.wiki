@@ -1,12 +1,12 @@
 # Schema
 A [schema] is a JSON object that has an array of nodes that describe what will be drawn. 
 
-`{nodes: []}`
+        {nodes: []}
 
 Other key/values can be included in the JSON object but are ignored. For example: 
 
-`{  description: "A useful description of the schema",
-nodes: []}`
+        {description: "A useful description of the schema",
+         nodes: []}`
 
 
 # Nodes
@@ -21,22 +21,24 @@ An array of nodes that make up the schema. Each node is specified using the foll
 * either:
      * sum: an array of translatorCodes that will be summed to provide the node's values or
      * calculator: an object made up of:
-         * prefetchfields: an array of translatorCodes which will be used in the calculation. For example: `["revenue.total"]`
-         * calculatorstring: a string representation of the function that the calculator will calculate. For example: `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
+         * prefetchfields: an array of translatorCodes which will be used in the calculation. For example: 
+
+        `["revenue.total"]`
+         * calculatorstring: a string representation of the function that the calculator will calculate. For example:
+
+        `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
 
 * layers: an array of layers that make up the constituent parts of the node (see below)
 
-`"nodes": [`
-
-`             {"id":"TotalLiabilities","shorttext":"Total Liabilities","groups":["balancesheet"],`
-
-`              "type":"tile","x":186,"y":200,`
-
-`              "sum":["liabilities.total"],`
-
-`              "layers":[]}`
-
-`]`
+          "nodes": [
+                    {"id":"TotalLiabilities",
+                     "shorttext":"Total Liabilities",
+                     "groups":["balancesheet"],
+                     "type":"tile","x":186,"y":200,
+                     "sum":["liabilities.total"],
+                     "layers":[]},
+                     ...
+                   ]
 
 ## layers
 The constituent parts of a node. Each layer is a [type]. Layers are drawn in the order they are presented which therefore determines the depth of the layers on the screen. 
