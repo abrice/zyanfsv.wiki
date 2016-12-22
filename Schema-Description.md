@@ -1,4 +1,15 @@
-## Node types
+# Nodes
+* id: a unique identifier for this node. Must only be composed of alphanumeric characters (letters and numerals)
+* shorttext: not used
+* groups: an array of groups to which this node belongs. Not used
+* type: One of "tile" (only one currently available)
+* x: a value, in pixels, of the x position of the node within the parent container (eg: the holding [div])
+* y: a value, in pixels, of the y position of the node within the parent container (eg: the holding [div])
+* sum: An array of translatorCodes that will be summed to provide the node's values
+* layers: An array of layers that make up the constituent parts of the node (see below)
+
+## layers
+The constituent parts of a node. Each layer is a [type]. Layers are drawn in the order they are presented which therefore determines the depth of the layers on the screen. 
 
 ### Type: rect
 Draws a rectangle
@@ -10,6 +21,8 @@ Draws a rectangle
    * fill: a colour value (#xxxxxx or "red") for the bar's fill
    * stroke: a colour value (#xxxxxx or "red") for the rectangle's border
    * strokewidth: a value, in pixels, for the width of the border around the rectangle
+   * rx: a value, in pixels, for the horizontal rounding of all the bar's corners. rx and ry are normally equal.
+   * ry: a value, in pixels, for the vertical rounding of all the bar's corners. rx and ry are normally equal.
 
 ### Type: barchart
 Draws the columns for a bar chart using the parent's values
