@@ -56,6 +56,13 @@ Draws a rectangle
    * rx: a value, in pixels, for the horizontal rounding of all the bar's corners. rx and ry are normally equal.
    * ry: a value, in pixels, for the vertical rounding of all the bar's corners. rx and ry are normally equal.
 
+For example:
+
+           {"type":"rect","width":122,"height":10,"xadd":-1,"yadd":40,
+                "spec": {"fill": "#8dd3c7","stroke":"#7795a9","strokewidth":"0"}
+            }
+
+
 ### Type: barchart
 Draws the columns for a bar chart using the parent's values
 * width: the width, in pixels, of the containing rectangle
@@ -63,7 +70,7 @@ Draws the columns for a bar chart using the parent's values
 * xadd: an offset, in pixels, to the parent x-position
 * yadd: an offset, in pixels, to the parent y-position
 * title: an object containing:
-   * shortext: needed?
+   * shorttext: needed?
    * dataformat:
 * scale: One of:
    * "self"
@@ -71,8 +78,14 @@ Draws the columns for a bar chart using the parent's values
 * scalefields: used if [scale] is set to "fields"
    * an array of translatorCodes that will be summed to establish the upper and lower scale bounds
 * spec: an object containing:
-   * fill: a colour value (#xxxxxx or "red") forthe bar's fill
+   * fill: a colour value (#xxxxxx or "red") for the bar's fill
 
+For example:
+    
+           {"type":"barchart","width":120,"height":70,"yadd":50,
+                "title":{"shorttext":": ","dataformat":",.4s"},
+                "scale":"fields","scalefields":["liabilities.current.total"],
+                "spec": {"fill": "#0e8e78"}
 
 ### Type: circle
 Draws a circle
