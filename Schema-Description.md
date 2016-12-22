@@ -10,14 +10,16 @@ nodes: []}`
 
 
 # Nodes
+An array of nodes that make up the schema. Each node is specified using the following properties:
+
 * id: a unique identifier for this node. Must only be composed of alphanumeric characters (letters and numerals)
 * shorttext: not used
 * groups: an array of groups to which this node belongs. Not used
 * type: One of "tile" (only one currently available)
 * x: a value, in pixels, of the x position of the node within the parent container (eg: the holding [div])
 * y: a value, in pixels, of the y position of the node within the parent container (eg: the holding [div])
-* sum: An array of translatorCodes that will be summed to provide the node's values
-* layers: An array of layers that make up the constituent parts of the node (see below)
+* sum: an array of translatorCodes that will be summed to provide the node's values
+* layers: an array of layers that make up the constituent parts of the node (see below)
 
 ## layers
 The constituent parts of a node. Each layer is a [type]. Layers are drawn in the order they are presented which therefore determines the depth of the layers on the screen. 
@@ -48,7 +50,7 @@ Draws the columns for a bar chart using the parent's values
    * "self"
    * "fields"
 * scalefields: used if [scale] is set to "fields"
-   * A list of translatorCodes that will be summed to establish the upper and lower scale bounds
+   * an array of translatorCodes that will be summed to establish the upper and lower scale bounds
 * spec: an object containing:
    * fill: a colour value (#xxxxxx or "red") foe the bar's fill
 
