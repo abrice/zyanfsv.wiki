@@ -28,7 +28,9 @@ An array of nodes that make up the schema. Each node is specified using the foll
 
         `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
 
-* layers: an array of layers that make up the constituent parts of the node (see below)
+* layers: an array of layers that make up the constituent parts of the node (see 'layers' section below)
+
+An example of a node would be:
 
           "nodes": [
                     {"id":"TotalLiabilities",
