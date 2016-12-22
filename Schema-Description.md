@@ -1,3 +1,14 @@
+# Schema
+A [schema] is a JSON object that has an array of nodes that describe what will be drawn. 
+
+`{nodes: []}`
+
+Other key/values can be included in the JSON object but are ignored. For example: 
+
+`{  description: "A useful description of the schema",
+nodes: []}`
+
+
 # Nodes
 * id: a unique identifier for this node. Must only be composed of alphanumeric characters (letters and numerals)
 * shorttext: not used
