@@ -18,8 +18,25 @@ An array of nodes that make up the schema. Each node is specified using the foll
 * type: One of "tile" (only one currently available)
 * x: a value, in pixels, of the x position of the node within the parent container (eg: the holding [div])
 * y: a value, in pixels, of the y position of the node within the parent container (eg: the holding [div])
-* sum: an array of translatorCodes that will be summed to provide the node's values
+* either:
+     * sum: an array of translatorCodes that will be summed to provide the node's values or
+     * calculator: an object made up of:
+         * prefetchfields: an array of translatorCodes which will be used in the calculation. For example: `["revenue.total"]`
+         * calculatorstring: a string representation of the function that the calculator will calculate. For example: `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
+
 * layers: an array of layers that make up the constituent parts of the node (see below)
+
+`"nodes": [`
+
+`             {"id":"TotalLiabilities","shorttext":"Total Liabilities","groups":["balancesheet"],`
+
+`              "type":"tile","x":186,"y":200,`
+
+`              "sum":["liabilities.total"],`
+
+`              "layers":[]}`
+
+`]`
 
 ## layers
 The constituent parts of a node. Each layer is a [type]. Layers are drawn in the order they are presented which therefore determines the depth of the layers on the screen. 
