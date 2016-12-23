@@ -76,7 +76,10 @@ Draws the columns for a bar chart using the parent's values
    * dataformat:
 * scale: One of:
    * "self"
-   * "fields"
+   * "value"  and use [scalevalue]
+   * "fields"  and use [scalefields]
+* scalevalue: used if [scale] is set to "value"
+   * a single value that will be used to establish the upper and lower scale bounds
 * scalefields: used if [scale] is set to "fields"
    * an array of translatorCodes that will be summed to establish the upper and lower scale bounds
 * spec: an object containing:
