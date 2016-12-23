@@ -25,7 +25,7 @@ A different taxonomy object can be introduced using the command specification an
 
 # Taxonomy file
 
-The taxonomy file:
+The taxonomy file holds the actual text that will appear within the visualisation if the schema uses i18 language conversion. The file:
 * Must be of a type .csv
 * Must contain a first column called [translatorCode]
 * Must contain one column for each language to be displayed. Each additional language column must use as its column header the two character language identifier
