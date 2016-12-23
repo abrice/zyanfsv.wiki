@@ -1,4 +1,4 @@
-## Providing data to a Zyan Financial Statement Visualisation
+# Providing data to a Zyan Financial Statement Visualisation
 
 ## Direct to the visualisation
 
