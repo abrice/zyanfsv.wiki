@@ -78,10 +78,12 @@ Draws the columns for a bar chart using the parent's values
    * "self"
    * "value"  and use [scalevalue]
    * "fields"  and use [scalefields]
+   * "max"  and use [scalefields]
 * scalevalue: used if [scale] is set to "value"
    * a single value that will be used to establish the upper and lower scale bounds
-* scalefields: used if [scale] is set to "fields"
-   * an array of translatorCodes that will be summed to establish the upper and lower scale bounds
+* scalefields: used if [scale] is set to "fields" or "max"
+   * "fields": an array of translatorCodes that will be summed to establish the upper bound. Zero is assumed for the lower bound.
+   * "max": an array of translatorCodes where the maximum period value will be used to establish the upper bound. Zero is assumed for the lower bound.
 * spec: an object containing:
    * fill: a colour value (#xxxxxx or "red") for the bar's fill
 
