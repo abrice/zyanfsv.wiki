@@ -29,6 +29,7 @@ An array of nodes that make up the schema. Each node is specified using the foll
         `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
 
 * layers: an array of layers that make up the constituent parts of the node (see 'layers' section below)
+* ignore: an Boolean value where 'true' means this node will not be processed. Available as a convenience so that individual nodes can remain in the schema but not appear in the visualisation. 
 
 An example of a node would be:
 
@@ -86,6 +87,9 @@ Draws the columns for a bar chart using the parent's values
    * "max": an array of translatorCodes where the maximum period value will be used to establish the upper bound. Zero is assumed for the lower bound.
 * spec: an object containing:
    * fill: a colour value (#xxxxxx or "red") for the bar's fill
+   * barwidth: the width, in pixels, of an individual bar. This value will overwide the default bar width
+   * barspacing: the width, in pixels, of the spacing between individual bars. This value will overwide the default bar barspacing
+   * rangemaxvalue: the maximum height of any bar in pixels. This value will overwide the default barchart rangemaxvalue
 
 For example:
     
