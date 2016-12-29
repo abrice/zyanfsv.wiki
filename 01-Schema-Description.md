@@ -116,7 +116,12 @@ For example:
            }
 
 ### Type: text
-Draws text
+Draws text. Three sources of text are supported:
+   * User-specified using the [shorttext] property
+   * Injecting a value, dvalue, or pvalue using [shorttextdatasource] and [shorttextdatasourceidx]
+   * Injecting a value using translatorCodes which provides multi-lingual support
+
+
 * shorttext: the text to display
 * i18id: a string value of the id referenced within the taxonomy file. If available, that value will be injected (and shorttext will be ignored). 
 * class: a string value of a pre-defined css class to be applied to the text
@@ -130,6 +135,17 @@ Draws text
    * fontweight: a string value of [bold] or [normal]
    * rotate: an angle, in degrees to rotate the text
    * opacity: a value, between 0 and 100, of the opacity of the text
+   * shorttextdatasource: a string value of:
+       * "values" - the actual values for each period or
+       * "dvalues" - the difference to the prior period or 
+       * "pvalues" - the percentage difference to the prior period
+            
+          eg:  values = [10,20,50]
+              dvalues = [ 0,10,30]
+              pvalues = [ 0,100,150]
+
+
+   * shorttextdatasourceidx: an index to the datasource. The datasource is in the same order as provided in the periods[] array. [0] means the first period in that array, n means the nth period in that array. [shorttextdatasourceidx] is zero-based.
 
 For example:
 
