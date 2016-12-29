@@ -115,3 +115,25 @@ For example:
             "spec": {"fill": "#ff5522","stroke":"#cccccc","strokewidth":"0"}
            }
 
+### Type: texte
+Draws text
+* shorttext: the text to display
+* i18id: a string value of the id referenced within the taxonomy file. If available, that value will be injected (and shorttext will be ignored). 
+* class: a string value of a pre-defined css class to be applied to the text
+* width: the width, in pixels, of the virtual width of the text. If the text is wider than the width, it will still fully display.
+* xadd: an offset, in pixels, to the parent x-position
+* yadd: an offset, in pixels, to the parent y-position
+* spec: an object containing:
+   * fill: a colour value (#xxxxxx or "red") for the fill
+   * textanchor: a string value of [middle], [start], or [end]
+   * fontsize: a value, in pixels, for the size of font to use
+   * fontweight: a string value of [bold] or [normal]
+   * rotate: an angle, in degrees to rotate the text
+   * opacity: a value, between 0 and 100, of the opacity of the text
+
+For example:
+
+           {"type": "text","i18id":"assets.noncurrent.investments","class":"titlestrongtext","width":46,"yadd":0,
+                "spec": {"fontsize":9,"textanchor": "middle","fill": "#000000"}},
+
+
