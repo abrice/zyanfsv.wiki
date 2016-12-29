@@ -115,7 +115,7 @@ For example:
             "spec": {"fill": "#ff5522","stroke":"#cccccc","strokewidth":"0"}
            }
 
-### Type: texte
+### Type: text
 Draws text
 * shorttext: the text to display
 * i18id: a string value of the id referenced within the taxonomy file. If available, that value will be injected (and shorttext will be ignored). 
@@ -133,7 +133,12 @@ Draws text
 
 For example:
 
-           {"type": "text","i18id":"assets.noncurrent.investments","class":"titlestrongtext","width":46,"yadd":0,
-                "spec": {"fontsize":9,"textanchor": "middle","fill": "#000000"}},
+           {"type": "text", 
+            "i18id":"assets.noncurrent.investments",
+            "class":"titlestrongtext",
+            "width":46,
+            "yadd":0,
+            "spec": {"fontsize":9,"textanchor": "middle","fill": "#000000"}
+           }
 
 
