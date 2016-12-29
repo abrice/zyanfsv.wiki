@@ -58,6 +58,7 @@ Draws a rectangle
    * strokewidth: a value, in pixels, for the width of the border
    * rx: a value, in pixels, for the horizontal rounding of all the bar's corners. rx and ry are normally equal.
    * ry: a value, in pixels, for the vertical rounding of all the bar's corners. rx and ry are normally equal.
+   * style: a string value reference to a predefined style. Currently styles are defined in the colourmapService. [style] allows a consistent fill/stroke colour to be applied more easily to a range of [rect]s
 
 For example:
 
