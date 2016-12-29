@@ -140,12 +140,14 @@ Draws text. Three sources of text are supported:
        * "dvalues" - the difference to the prior period or 
        * "pvalues" - the percentage difference to the prior period
             
-          eg:  values = [10,20,50]
-              dvalues = [ 0,10,30]
-              pvalues = [ 0,100,150]
-
+                  eg:  values = [10,20,50]
+                      dvalues = [ 0,10,30]
+                      pvalues = [ 0,100,150]
 
    * shorttextdatasourceidx: an index to the datasource. The datasource is in the same order as provided in the periods[] array. [0] means the first period in that array, n means the nth period in that array. [shorttextdatasourceidx] is zero-based.
+   * shorttextdataformat: a string value of a d3 format specification. eg: ",.1f"
+   * shorttextdataformatsuffix: a string value that will be appended to the end of the displayed text. eg "%"
+
 
 For example:
 
