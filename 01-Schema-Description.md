@@ -29,7 +29,7 @@ An array of nodes that make up the schema. Each node is specified using the foll
         `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
 
 * layers: an array of layers that make up the constituent parts of the node (see 'layers' section below)
-* ignore: a Boolean value where 'true' means this node will not be processed. Available as a convenience so that individual nodes can remain in the schema but not appear in the visualisation. 
+* ignore: a Boolean value where 'true' means this node will not be processed. Available as a convenience so that individual nodes can remain in the schema but not appear in the visualisation. It is not necessary for normal nodes.
 
 An example of a node would be:
 
