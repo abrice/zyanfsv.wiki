@@ -118,11 +118,11 @@ For example:
 ### Type: text
 Draws text. Three sources of text are supported:
 
-1    1 User-specified using the [shorttext] property
+1 User-specified using the [shorttext] property
 
-2    2 Injecting a value, dvalue, or pvalue using [shorttextdatasource] and [shorttextdatasourceidx]
+2 Injecting a value, dvalue, or pvalue using [shorttextdatasource] and [shorttextdatasourceidx]
 
-3    3 Injecting a value using translatorCodes which provides multi-lingual support
+3 Injecting a value using translatorCodes which provides multi-lingual support
 
 
 * shorttext: the text to display
