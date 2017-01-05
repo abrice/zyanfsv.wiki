@@ -16,7 +16,10 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cost.operating.research|R&D|Value for Research and Development costs|
 |cost.operating.general|General & Admin|Value for General and Administration costs (excluding non-recurring)|
 |cost.operating.nonrecurring|Non-Recurring|Value for all non-recurring operating costs|
+|cost.operating.other|Other operating costs|Value for all other operating costs|
 |cost.operating.total|Expenses|Sum of all (R&D, General, non-recurring) operating costs. Used in calculating [profit.ebit]|
+||||
+|profit.ebit|EBIT|Earnings before Income and Taxes|
 ||||
 |cost.interest|Interest||
 |cost.tax|Tax||
