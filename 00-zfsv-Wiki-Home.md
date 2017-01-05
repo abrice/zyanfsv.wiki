@@ -42,7 +42,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |assets.total|Total Assets|Current assets + non-current assets|
 ||||
 |liabilities.current.payables|Payables||
-|liabilities.current.shorttermDebt|Short-term Debt||
+|liabilities.current.debt|Short-term and current period long-term debt||
 |liabilities.current.other|Other||
 |liabilities.current.total|Current Liabilities|Sum of all current liabilities (Payables, other)|
 ||||
