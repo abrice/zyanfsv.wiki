@@ -57,21 +57,17 @@ These are the standard zfsv translatorCodes with their English display titles:
 |equity.other|Other Equity||
 |equity.total|Total Equity||
 ||||
-|cashflow.depreciation|Depreciation||
-|cashflow.adjustments|Adjustments|Any operating adjustments to [profit.netIncome]|
+|cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
+|cashflow.operating.costs|Change in Costs|Changes in operating costs|
+|cashflow.operating.depreciation|Depreciation||
+|cashflow.operating.other|Change in Other|Changes in any other operating cashflows|
 ||||
-|cashflow.change.receivables|Change in Receivables||
-|cashflow.change.inventory|Change in Inventories||
-|cashflow.change.currentAssets|Change in other cashflows from current assets|excluding cash, receivables, and inventory|
+|cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
 ||||
-|cashflow.change.currentLiabilities|Change in other cashflows from current liabilities|excluding short-term debt|
-|cashflow.operatingOther|Change in Other|Changes in any other cashflows from operating activities|
-||||
-|cashflow.operating.total|Total Operating Cashflow|Depreciation, adjustments,change in receivables, inventory, other current assets, change in other current liabilities|
-||||
-|cashflow.capex|Capital Expenditures||
-|cashflow.change.investments|Change in Investments||
-|cashflow.investingOther|Change in Other|Changes in any other cashflows from investing activities|
+|cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
+|cashflow.investing.purchases|Change in Purchases|Purchases of assets|
+|cashflow.investing.investments|Change in Investments|Purchases of investments|
+|cashflow.investing.other|Change in Other|Changes in any other investing cashflows|
 ||||
 |cashflow.investing.total|Total Investing Cashflow||
 ||||
