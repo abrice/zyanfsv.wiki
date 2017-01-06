@@ -9,7 +9,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 
 
 
-* Profit & Loss: Revenue and Gross Profit
+### Profit & Loss: Revenue and Gross Profit
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -18,7 +18,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |profit.gross|Gross Profit|[revenue-total]-[cost.revenue]|
 
 
-* Profit & Loss: Expenses and EBIT
+### Profit & Loss: Expenses and EBIT
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -31,7 +31,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |profit.ebit|EBIT|Earnings before Income and Taxes|
 
 
-* Profit & Loss: Post-EBIT and Net Income
+### Profit & Loss: Post-EBIT and Net Income
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -42,7 +42,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |profit.netIncome|Net Income||
 
 
-* Balance Sheet: Assets
+### Balance Sheet: Assets
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -61,7 +61,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |assets.total|Total Assets|Current assets + non-current assets|
 
 
-* Balance Sheet: Libilities
+### Balance Sheet: Libilities
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -77,7 +77,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |liabilities.total|Total Liabilities||
 
 
-* Balance Sheet: Equity
+### Balance Sheet: Equity
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -100,7 +100,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
 
 
-* Cashflow: Investing
+### Cashflow: Investing
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -112,7 +112,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.investing.total|Total Investing Cashflow||
 
 
-* Cashflow: Financing
+### Cashflow: Financing
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
@@ -124,7 +124,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.financing.total|Total Financing Cashflow||
 
 
-* Cashflow: Ancilliary
+### Cashflow: Ancilliary
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
