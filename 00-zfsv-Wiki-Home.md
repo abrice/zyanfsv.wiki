@@ -7,12 +7,21 @@ The zfsv website is [here](http://zyanfsv.appspot.com/).
 # translatorCodes
 These are the standard zfsv translatorCodes with their English display titles:
 
+
+
+* Profit & Loss: Revenue and Gross Profit
+
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |revenue.total |Revenue|Value for all the revenue. Used in [gross.profit] calculation|
 |cost.revenue|Cost of Revenue|Value for all the direct costs of revenue. Used in [gross.profit] calculation|
 |profit.gross|Gross Profit|[revenue-total]-[cost.revenue]|
-||||
+
+
+* Profit & Loss: Expenses and EBIT
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |cost.operating.research|R&D|Value for Research and Development costs|
 |cost.operating.general|General & Admin|Value for General and Administration costs (excluding non-recurring)|
 |cost.operating.nonrecurring|Non-Recurring|Value for all non-recurring operating costs|
@@ -20,13 +29,23 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cost.operating.total|Expenses|Sum of all (R&D, General, non-recurring) operating costs. Used in calculating [profit.ebit]|
 ||||
 |profit.ebit|EBIT|Earnings before Income and Taxes|
-||||
+
+
+* Profit & Loss: Post-EBIT and Net Income
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |cost.interest|Interest||
 |cost.tax|Tax||
 |cost.minorityInterest|Minority|Value for minority interests following [profit.ebit] calculation|
 |cost.other|Other|Value for any other adjustments following [profit.ebit] calculation|
 |profit.netIncome|Net Income||
-||||
+
+
+* Balance Sheet: Assets
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |assets.current.cash|Cash||
 |assets.current.other|Other||
 |assets.current.receivables|Receivables||
@@ -40,7 +59,12 @@ These are the standard zfsv translatorCodes with their English display titles:
 |assets.noncurrent.total|Non-Current Assets|Sum of all non-current assets (Investments, property, other)|
 ||||
 |assets.total|Total Assets|Current assets + non-current assets|
-||||
+
+
+* Balance Sheet: Libilities
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |liabilities.current.payables|Payables||
 |liabilities.current.debt|Debt|Short-term and current period long-term debt|
 |liabilities.current.other|Other||
@@ -51,15 +75,21 @@ These are the standard zfsv translatorCodes with their English display titles:
 |liabilities.noncurrent.total|Non-Current Liabilities|Sum of all non-current liabilities (Debt, other)|
 ||||
 |liabilities.total|Total Liabilities||
-||||
+
+
+* Balance Sheet: Equity
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |equity.stock.common|Common Stock||
 |equity.retainedEarnings|Retained Earnings||
 |equity.other|Other Equity||
+||||
 |equity.total|Total Equity||
 
 
-* Cashflow
-    * Operating
+* Cashflow: Operating
+
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
@@ -70,7 +100,8 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
 
 
-    * Financing
+* Cashflow: Investing
+
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
@@ -79,14 +110,24 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.investing.other|Change in Other|Changes in any other investing cashflows|
 ||||
 |cashflow.investing.total|Total Investing Cashflow||
-||||
+
+
+* Cashflow: Financing
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |cashflow.financing.receipts|Change in Receipts|Changes in financing receipts|
 |cashflow.financing.costs|Change in Costs|Financing costs|
 |cashflow.financing.debt|Change in Debt|Change in debt|
 |cashflow.financing.other|Change in Other|Changes in any other investing cashflows|
 ||||
 |cashflow.financing.total|Total Financing Cashflow||
-||||
+
+
+* Cashflow: Ancilliary
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |cashflow.change.total|Total Cashflow Change||
 ||||
 |cashflow.change.fx|Change in FX|Total effect of foreign exchange changes|
