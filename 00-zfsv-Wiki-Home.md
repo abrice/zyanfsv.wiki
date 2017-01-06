@@ -56,19 +56,19 @@ These are the standard zfsv translatorCodes with their English display titles:
 |equity.retainedEarnings|Retained Earnings||
 |equity.other|Other Equity||
 |equity.total|Total Equity||
-||||
+
+
+* Cashflow
+
+|translatorCode|Display Title (en)|Description|
+|---|---|---|
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.costs|Change in Costs|Changes in operating costs|
 |cashflow.operating.depreciation|Depreciation||
 |cashflow.operating.other|Change in Other|Changes in any other operating cashflows|
 ||||
 |cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
-
-
-* Test of new Table
-
-|translatorCodez|Display Title (en)z|Descriptionz|
-|---|---|---|
+||||
 |cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
 |cashflow.investing.purchases|Change in Purchases|Purchases of assets|
 |cashflow.investing.investments|Change in Investments|Purchases of investments|
