@@ -63,7 +63,9 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.operating.other|Change in Other|Changes in any other operating cashflows|
 ||||
 |cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
-||||
+
+
+
 |cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
 |cashflow.investing.purchases|Change in Purchases|Purchases of assets|
 |cashflow.investing.investments|Change in Investments|Purchases of investments|
