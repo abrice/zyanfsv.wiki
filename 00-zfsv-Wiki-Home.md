@@ -71,12 +71,15 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |cashflow.investing.total|Total Investing Cashflow||
 ||||
-|cashflow.dividends|Dividends||
-|cashflow.change.currentDebt|Change in Current Debt||
-|cashflow.change.noncurrentDebt|Change in non-current Debt|Change in debt not covered by [cashflow.change.currentDebt]|
-|cashflow.financingOther|Change in Other|Changes in any other cashflows from financing activities|
+|cashflow.financing.receipts|Change in Receipts|Changes in financing receipts|
+|cashflow.financing.costs|Change in Costs|Financing costs|
+|cashflow.financing.debt|Change in Debt|Change in debt|
+|cashflow.financing.other|Change in Other|Changes in any other investing cashflows|
+||||
 |cashflow.financing.total|Total Financing Cashflow||
 ||||
-|cashflow.totalChange|Total Cash Change||
+|cashflow.change.total|Total Cashflow Change||
 ||||
 |cashflow.change.fx|Change in FX|Total effect of foreign exchange changes|
+|cashflow.cash.start|Cash Start|Value of Cash at period start|
+|cashflow.cash.end|Cash End|Value of Cash at period end|
