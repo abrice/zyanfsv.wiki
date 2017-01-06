@@ -81,14 +81,14 @@ These are the standard zfsv translatorCodes with their English display titles:
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
-|equity.stock.common|Common Stock||
-|equity.retainedEarnings|Retained Earnings||
-|equity.other|Other Equity||
+|equity.stock.common|Common Stock|Value of issued common stock|
+|equity.retainedEarnings|Retained Earnings|Value of retained earnings|
+|equity.other|Other Equity|Value of all other equity amounts|
 ||||
 |equity.total|Total Equity||
 
 
-* Cashflow: Operating
+### Cashflow: Operating
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
