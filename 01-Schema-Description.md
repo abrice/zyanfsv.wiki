@@ -15,7 +15,11 @@ An array of nodes that make up the schema. Each node is specified using the foll
 * id: a unique identifier for this node. Must only be composed of alphanumeric characters (letters and numerals)
 * shorttext: not used
 * groups: an array of groups to which this node belongs. Not used
-* type: One of "tile" (only one currently available)
+* type: One of:
+     * "tile" A display element consisting of one or more layers
+     * "validator": a [calculatorstring] and a [template] to perform a calculation validating tiles
+     * "ignore": the node will not be processed. Available as a convenience so that individual nodes can remain in the schema but not appear in the visualisation. Useful for comments, code-spaces, or test tiles within the schema.
+
 * x: a value, in pixels, of the x position of the node within the parent container (eg: the holding [div])
 * y: a value, in pixels, of the y position of the node within the parent container (eg: the holding [div])
 * either:
@@ -29,7 +33,6 @@ An array of nodes that make up the schema. Each node is specified using the foll
         `"return Math.round(d['revenue.total']+(d['revenue.total'])*1000)/10;"}`
 
 * layers: an array of layers that make up the constituent parts of the node (see 'layers' section below)
-* ignore: a Boolean value where 'true' means this node will not be processed. Available as a convenience so that individual nodes can remain in the schema but not appear in the visualisation. It is not necessary for normal nodes.
 
 An example of a node would be:
 
