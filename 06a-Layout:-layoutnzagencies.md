@@ -13,6 +13,7 @@
     assets.total,      Entity 1,   Total Assets,         100,  200,  300,  400
     liabilities.total, Entity 1,   Total Liabilities,     70,  170,  270,  370
 or
+
     translatorCode,    entityCode, item,                Year 1, Year 2, Year 3, Year 4
-    assets.total,      Entity 1,   Total Assets,         100,      200,    300,    400
-    liabilities.total, Entity 1,   Total Liabilities,     70,      170,    270,    370
+    assets.total,      Entity 1,   Total Assets,           100,    200,    300,    400
+    liabilities.total, Entity 1,   Total Liabilities,       70,    170,    270,    370
