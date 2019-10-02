@@ -1,2 +1,4 @@
 * translatorCodes
 * Visualisations
+    - Radar
+    - Column
