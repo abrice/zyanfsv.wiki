@@ -1,4 +1,9 @@
-* translatorCodes
-* Visualisations
+* **translatorCodes**
+
+***
+
+* **Visualisations**
     - Radar
     - Column
+
+***
