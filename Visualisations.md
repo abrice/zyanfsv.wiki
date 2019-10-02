@@ -9,9 +9,9 @@
 * margin: {}
 * roundstrokes: t/f
 * series-svgs: []
-   Roll-around array of svg properties for a band. 
+    Roll-around array of svg properties for a band. 
 * series-highlight-svgs: []
-   Roll-around array of svg properties that are applied when a period highlight is requested.
+    Roll-around array of svg properties that are applied when a period highlight is requested.
 * markers: {}
   - svg: {}
   - highlight-svg: {}
