@@ -6,7 +6,7 @@ The zynalytics sites
 
 ***
 
-* **translatorCodes**
+* **[translatorCodes](translatorCodes)**
 
 ***
 
