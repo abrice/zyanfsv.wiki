@@ -1,9 +1,4 @@
 
-Welcome to the Zyan Financial Statement Visualisation (zfsv) wiki. 
-
-The zfsv website is [here](http://zyanfsv.appspot.com/).
-
-
 # translatorCodes
 These are the standard zfsv translatorCodes with their English display titles:
 
