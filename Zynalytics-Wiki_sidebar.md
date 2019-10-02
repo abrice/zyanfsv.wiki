@@ -1,5 +1,4 @@
-Wiki Home
-
+[Wiki Home](Home)
 ***
 
 The zynalytics sites
