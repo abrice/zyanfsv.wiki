@@ -1,12 +1,12 @@
 # Radar
 ## A configurable radar chart. A chart configuration object is specified within a [layout] schema.
 ### Component
-* x: number
+* **x**: number
 
     Any horizontal offset from the layout node's parent x location. 
 
     Can be negative.   
-* y: number
+* **y**: number
     Any vertical offset from the layout node's parent y location.
 
     Can be negative.
