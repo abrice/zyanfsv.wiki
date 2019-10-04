@@ -89,7 +89,8 @@ These are the standard zfsv translatorCodes with their English display titles:
 |---|---|---|
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.receipts.crown|Change in Receipts|Changes in operating receipts|
-|cashflow.operating.receipts.department|Change in Receipts|Changes in operating receipts|
+|cashflow.operating.receipts.department|Receipts from departments|Changes in operating receipts|
+|cashflow.operating.receipts.interest|Interest Receipts|Changes in operating receipts|
 |cashflow.operating.receipts.charges|Receipts from charges|Changes in operating receipts|
 |cashflow.operating.receipts.other|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.costs|Change in Costs|Changes in operating costs|
