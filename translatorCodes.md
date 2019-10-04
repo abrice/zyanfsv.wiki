@@ -88,6 +88,9 @@ These are the standard zfsv translatorCodes with their English display titles:
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
+|cashflow.operating.receiptscrown|Change in Receipts|Changes in operating receipts|
+|cashflow.operating.receiptsdepartment|Change in Receipts|Changes in operating receipts|
+|cashflow.operating.receiptsother|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.costs|Change in Costs|Changes in operating costs|
 |cashflow.operating.staff|Change in Staff Costs|Changes in operating costs|
 |cashflow.operating.capitalcharges|Payment of capital charges|Changes in operating costs|
@@ -118,6 +121,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.financing.receipts|Change in Receipts|Changes in financing receipts|
+|cashflow.financing.capitalnew|New capital|Changes in financing receipts|
 |cashflow.financing.interest|Change in interest|Changes in financing receipts|
 |cashflow.financing.costs|Change in Costs|Financing costs|
 |cashflow.financing.capitalreturn|Return of capital|Financing costs|
