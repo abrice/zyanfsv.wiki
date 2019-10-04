@@ -89,6 +89,9 @@ These are the standard zfsv translatorCodes with their English display titles:
 |---|---|---|
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.costs|Change in Costs|Changes in operating costs|
+|cashflow.operating.staff|Change in Staff Costs|Changes in operating costs|
+|cashflow.operating.suppliers|Change in Suppliers' Costs|Changes in operating costs|
+|cashflow.operating.tax|Change in Operating Tax Costs|Changes in operating costs|
 |cashflow.operating.depreciation|Depreciation||
 |cashflow.operating.other|Change in Other|Changes in any other operating cashflows|
 ||||
@@ -101,6 +104,8 @@ These are the standard zfsv translatorCodes with their English display titles:
 |---|---|---|
 |cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
 |cashflow.investing.purchases|Change in Purchases|Purchases of assets|
+|cashflow.investing.assets|Purchases of assets|Purchases of assets|
+|cashflow.investing.intangibles|Purchases of intangibles|Purchases of assets|
 |cashflow.investing.investments|Change in Investments|Purchases of investments|
 |cashflow.investing.other|Change in Other|Changes in any other investing cashflows|
 ||||
@@ -112,7 +117,10 @@ These are the standard zfsv translatorCodes with their English display titles:
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.financing.receipts|Change in Receipts|Changes in financing receipts|
+|cashflow.financing.interest|Change in interest|Changes in financing receipts|
 |cashflow.financing.costs|Change in Costs|Financing costs|
+|cashflow.financing.capitalreturn|Return of capital|Financing costs|
+|cashflow.financing.debtreturn|Repaid financial liabilities|Change in debt|
 |cashflow.financing.debt|Change in Debt|Change in debt|
 |cashflow.financing.other|Change in Other|Changes in any other investing cashflows|
 ||||
