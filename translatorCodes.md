@@ -107,6 +107,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
 |cashflow.investing.receipts|Change in Receipts|Changes in investing receipts|
+|cashflow.investing.receipts.assets|Sale of assets|Changes in investing receipts|
 |cashflow.investing.receipts.interest.earned|Earned interest|Changes in investing receipts|
 |cashflow.investing.purchases|Change in Purchases|Purchases of assets|
 |cashflow.investing.purchases.assets|Purchases of assets|Purchases of assets|
