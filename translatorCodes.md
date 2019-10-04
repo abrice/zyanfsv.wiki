@@ -90,6 +90,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.operating.receipts|Change in Receipts|Changes in operating receipts|
 |cashflow.operating.costs|Change in Costs|Changes in operating costs|
 |cashflow.operating.staff|Change in Staff Costs|Changes in operating costs|
+|cashflow.operating.capitalcharges|Payment of capital charges|Changes in operating costs|
 |cashflow.operating.suppliers|Change in Suppliers' Costs|Changes in operating costs|
 |cashflow.operating.tax|Change in Operating Tax Costs|Changes in operating costs|
 |cashflow.operating.depreciation|Depreciation||
