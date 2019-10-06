@@ -17,6 +17,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 
 |translatorCode|Display Title (en)|Description|
 |---|---|---|
+|cost.operating.depreciation|Depreciation|Depreciation and Amortisation costs|
 |cost.operating.research|R&D|Value for Research and Development costs|
 |cost.operating.general|General & Admin|Value for General and Administration costs (excluding non-recurring)|
 |cost.operating.nonrecurring|Non-Recurring|Value for all non-recurring operating costs|
