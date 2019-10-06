@@ -138,6 +138,8 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.financing.costs.debt.paid|Repaid financial liabilities|Change in debt|
 |cashflow.financing.costs.financelease|Financial lease payments|Change in debt|
 |cashflow.financing.debt|Change in Debt|Change in debt|
+|cashflow.financing.debt.new|New Debt|Change in debt|
+|cashflow.financing.debt.repaid|Repaid Debt|Change in debt|
 |cashflow.financing.other|Change in Other|Changes in any other investing cashflows|
 ||||
 |cashflow.financing.total|Total Financing Cashflow||
