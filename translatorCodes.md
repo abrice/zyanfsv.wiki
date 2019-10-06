@@ -132,6 +132,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.financing.receipts.capital.new|New capital|Changes in financing receipts|
 |cashflow.financing.receipts.interest.earned|Earned interest|Changes in financing receipts|
 |cashflow.financing.costs.interest.paid|Interest Paid|Financing costs|
+|cashflow.financing.costs.dividends.paid|Dividends|Financing costs|
 |cashflow.financing.costs|Change in Costs|Financing costs|
 |cashflow.financing.costs.capital.returned|Return of capital|Financing costs|
 |cashflow.financing.costs.debt.paid|Repaid financial liabilities|Change in debt|
