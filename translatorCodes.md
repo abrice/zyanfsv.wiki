@@ -101,8 +101,8 @@ These are the standard zfsv translatorCodes with their English display titles:
 |cashflow.operating.costs.operatingtax|Change in Operating Tax Costs|Changes in operating costs|
 |cashflow.operating.depreciation|Depreciation||
 |cashflow.operating.change.receivables|Change in Receivables|Changes in Receivables|
-|cashflow.operating.change.inventories|Change in Receivables|Changes in Receivables|
-|cashflow.operating.change.payables|Change in Receivables|Changes in Receivables|
+|cashflow.operating.change.inventories|Change in Inventories|Changes in Inventories|
+|cashflow.operating.change.payables|Change in Payables|Changes in Payables|
 |cashflow.operating.other|Change in Other|Changes in any other operating cashflows|
 ||||
 |cashflow.operating.total|Total Operating Cashflow|Sum of all operating cashflows|
