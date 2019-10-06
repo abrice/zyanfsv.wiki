@@ -53,7 +53,6 @@ These are the standard zfsv translatorCodes with their English display titles:
 |assets.noncurrent.specialist|Specialist assets|Property, plant, and equipment|
 |assets.noncurrent.goodwill|Goodwill||
 |assets.noncurrent.intangibles|Intangibles||
-|assets.noncurrent.provisions|Provisions||
 |assets.noncurrent.other|Other||
 |assets.noncurrent.total|Non-Current Assets|Sum of all non-current assets (Investments, property, other)|
 ||||
@@ -70,6 +69,7 @@ These are the standard zfsv translatorCodes with their English display titles:
 |liabilities.current.total|Current Liabilities|Sum of all current liabilities (Payables, other)|
 ||||
 |liabilities.noncurrent.debt|Debt||
+|liabilities.noncurrent.provisions|Provisions||
 |liabilities.noncurrent.other|Other||
 |liabilities.noncurrent.total|Non-Current Liabilities|Sum of all non-current liabilities (Debt, other)|
 ||||
