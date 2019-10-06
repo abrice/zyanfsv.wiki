@@ -50,7 +50,9 @@ These are the standard zfsv translatorCodes with their English display titles:
 ||||
 |assets.noncurrent.investments|Investments||
 |assets.noncurrent.property|Property and Equipment|Property, plant, and equipment|
+|assets.noncurrent.specialist|Specialist assets|Property, plant, and equipment|
 |assets.noncurrent.goodwill|Goodwill||
+|assets.noncurrent.intangibles|Intangibles||
 |assets.noncurrent.other|Other||
 |assets.noncurrent.total|Non-Current Assets|Sum of all non-current assets (Investments, property, other)|
 ||||
